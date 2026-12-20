@@ -1,0 +1,26 @@
+name: feech_font_song
+version: 1.0.0
+description: "Flutter Experience Emma Can Help - Font - Song"
+homepage: "https://github.com/shanyuliang/feech_font_song"
+repository: "https://github.com/shanyuliang/feech_font_song"
+issue_tracker: "https://github.com/shanyuliang/feech_font_song/issues"
+platforms:
+  android:
+  ios:
+  linux:
+  macos:
+  web:
+  windows:
+environment:
+  sdk: ">=3.13.7 <4.0.0"
+  flutter: ">=3.47.8"
+dependencies:
+  flutter:
+    sdk: flutter
+flutter:
+  generate: true
+  uses-material-design: true
+  fonts:
+    - family: SongTi
+      fonts:
+        - asset: assets/fonts/NotoSerifSC-VariableFont_wght.ttf
