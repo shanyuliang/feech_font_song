@@ -12,6 +12,29 @@ Use `dart pub publish` to publish new packages. Before that, make sure you have 
 dart run build_runner build
 ```
 
+## Example usage
+
+The font is registered by the package and can be used with the `SongTi` family:
+
+```dart
+Text(
+  '你好，世界',
+  style: const TextStyle(
+    fontFamily: 'SongTi',
+    package: 'feech_font_song',
+  ),
+)
+```
+
+```dart
+Text(
+  '你好，世界',
+  style: const TextStyle(
+    fontFamily: 'packages/feech_font_song/SongTi',
+  ),
+)
+```
+
 ## Additional information
 
 Contact me via shanyuliang@gmail.com
